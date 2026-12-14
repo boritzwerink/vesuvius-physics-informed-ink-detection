@@ -1,0 +1,25 @@
+{
+  "training_segments": [
+    "w035",
+    "w039",
+    "w040",
+    "w041"
+  ],
+  "test_segment": "w044",
+  "training_pixels": 240000,
+  "test_pixels": 150000,
+  "test_ink_fraction": 0.3805266666666667,
+  "evaluation_scope": "Held-out refinement segment, not unseen scroll",
+  "official": {
+    "AP": 0.9991751898082839,
+    "ROC_AUC": 0.999506550799832
+  },
+  "control": {
+    "AP": 0.9992442284411927,
+    "ROC_AUC": 0.9995297947234967
+  },
+  "physical_hybrid": {
+    "AP": 0.9992521212301565,
+    "ROC_AUC": 0.999534321351401
+  }
+}

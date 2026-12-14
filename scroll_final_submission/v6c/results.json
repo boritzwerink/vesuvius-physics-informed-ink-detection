@@ -1,0 +1,87 @@
+{
+  "training_segments": [
+    "w035",
+    "w039",
+    "w040",
+    "w041"
+  ],
+  "scope": "Official online-validation regions; not unseen to checkpoint development. Frozen V6b features and hyperparameters.",
+  "checkpoint": "/kaggle/working/models/hybrid_3d2d-seed42/step-075000.pth",
+  "segments": {
+    "pherc0139-w016": {
+      "samples": 150000,
+      "ink_fraction": 0.23168,
+      "supervised_pixels": 500381,
+      "validation_pixels": 178146,
+      "intersection_pixels": 178146,
+      "shape": [
+        7020,
+        7220
+      ],
+      "metrics": {
+        "official": {
+          "AP": 0.6215968527228855,
+          "ROC_AUC": 0.7732958193395701
+        },
+        "control": {
+          "AP": 0.6663469900959449,
+          "ROC_AUC": 0.8054535177404036
+        },
+        "physical_hybrid": {
+          "AP": 0.6598292741329088,
+          "ROC_AUC": 0.7994282338368739
+        }
+      }
+    },
+    "pherc0814-46527": {
+      "samples": 150000,
+      "ink_fraction": 0.3735266666666667,
+      "supervised_pixels": 428993,
+      "validation_pixels": 161051,
+      "intersection_pixels": 161051,
+      "shape": [
+        2130,
+        3455
+      ],
+      "metrics": {
+        "official": {
+          "AP": 0.8394671672091469,
+          "ROC_AUC": 0.8745116266435632
+        },
+        "control": {
+          "AP": 0.8341371767075166,
+          "ROC_AUC": 0.8688899368400531
+        },
+        "physical_hybrid": {
+          "AP": 0.8406538249325354,
+          "ROC_AUC": 0.8736343287796648
+        }
+      }
+    },
+    "pherc1667-w029": {
+      "samples": 150000,
+      "ink_fraction": 0.23067333333333334,
+      "supervised_pixels": 1213836,
+      "validation_pixels": 382353,
+      "intersection_pixels": 382353,
+      "shape": [
+        9500,
+        7830
+      ],
+      "metrics": {
+        "official": {
+          "AP": 0.7358019618067925,
+          "ROC_AUC": 0.8695092771110084
+        },
+        "control": {
+          "AP": 0.7568871333006528,
+          "ROC_AUC": 0.8799464379258278
+        },
+        "physical_hybrid": {
+          "AP": 0.7405205333983466,
+          "ROC_AUC": 0.8646183700574823
+        }
+      }
+    }
+  }
+}
